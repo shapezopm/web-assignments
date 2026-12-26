@@ -40,6 +40,8 @@ php artisan migrate --seed
 
 ## Запуск тестов в Windows
 
+Если сайт уже настроен в OSPanel, можно скачать только [Start-QA.bat](https://raw.githubusercontent.com/shapezopm/restaurant-tests/main/Start-QA.bat). При первом запуске нужен Git for Windows. Батник скачивает фиксированную версию тестов из shapezopm/restaurant-tests в %LOCALAPPDATA%\RestaurantQA и повторно использует её. Для запуска без Git скачайте весь проект через Code → Download ZIP и распакуйте архив. На новом компьютере сначала настройте Laravel и MySQL по инструкции ниже.
+
 Дважды щёлкните **Start-QA.bat** в корне репозитория. При первом запуске нужны интернет и Node.js с npm. Батник установит зависимости Playwright и Chromium, запустит PHP на 127.0.0.1:8012 и покажет все 10 сценариев в браузере. После остановки PHP откроется HTML-отчёт. Оставьте консоль открытой на время просмотра. Результаты последнего запуска находятся в тестирование/restraunt-tests/reports.
 
 ### Подготовка на новом компьютере
