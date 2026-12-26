@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+vendor/
+node_modules/
+reports/
+test-results/
+*.zip
+*.log
+*.sqlite
+auth.json
+*.pem
+*.key
+.idea/
+.vscode/

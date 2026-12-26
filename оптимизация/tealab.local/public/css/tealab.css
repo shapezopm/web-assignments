@@ -1,0 +1,17 @@
+
+:root{--bs-body-font-family:system-ui,-apple-system,Segoe UI,sans-serif;--bs-primary:#376b59;--bs-primary-rgb:55,107,89;--bs-body-color:#243d34}
+body.bg-light{background:#f2f5ee!important;min-height:100vh}
+.navbar.bg-dark{background:#264b3e!important;border-bottom:4px solid #c7a375;padding-block:1.05rem}
+.navbar-brand{font-weight:750;font-size:1.5rem;letter-spacing:.04em}
+h1,h2{font-weight:720;color:#264b3e;letter-spacing:-.025em}
+.tea-intro{padding:1.5rem 1.75rem;border-radius:15px;background:#dfead7;border:1px solid #cadcc5;margin-bottom:1.5rem}
+.tea-intro h1{margin-bottom:0}
+.btn-primary,.btn-success{--bs-btn-bg:#376b59;--bs-btn-border-color:#376b59;--bs-btn-hover-bg:#264b3e;--bs-btn-hover-border-color:#264b3e}
+.btn-outline-info{--bs-btn-color:#376b59;--bs-btn-border-color:#376b59;--bs-btn-hover-color:white;--bs-btn-hover-bg:#376b59;--bs-btn-hover-border-color:#376b59}
+.btn-outline-warning{--bs-btn-color:#885827;--bs-btn-border-color:#ba9567;--bs-btn-hover-bg:#e9d8b8;--bs-btn-hover-border-color:#ba9567}
+.card{border-radius:16px;border:1px solid #dce5d8;background:#fffffc;overflow:hidden;box-shadow:0 10px 24px #29463c0b!important}
+.card-img-top{object-fit:cover}.card .bg-secondary{background:linear-gradient(135deg,#d9e8cb,#829b83)!important;color:#274638!important}
+.card-title{color:#264b3e;font-weight:700}.card-footer{padding:1rem}
+.form-control:focus,.form-select:focus{border-color:#80aa92;box-shadow:0 0 0 .2rem #376b592c}
+.form-check-input:checked{background-color:#376b59;border-color:#376b59}
+@media(max-width:600px){.tea-intro{padding:1rem}.tea-intro .d-flex{flex-wrap:wrap;gap:.6rem}}
