@@ -97,7 +97,15 @@ test('P01 — создание клиента с телефоном', async ({ p
   const name = 'ААА QA клиент ' + Date.now();
   const phone = '+7 900 000-11-22';
   await addClient(page, name, phone);
-  await expect(rowFor(page, name)).toContainText(phone);
+  // Клиенты отсортированы по имени. После повторных прогонов запись может быть на следующей странице.
+  const row = rowFor(page, name);
+  const next = page.getByRole('link', { name: 'Далее →' });
+  while (!(await row.count()) && await next.isVisible()) {
+    const current = page.url();
+    await next.click();
+    await expect(page).not.toHaveURL(current);
+  }
+  await expect(row).toContainText(phone);
 });
 
 test('P02 — добавленное блюдо доступно в новом заказе', async ({ page }) => {

@@ -2,7 +2,7 @@
 setlocal
 chcp 65001 >nul
 set "base=%~dp0"
-set "rev=bcdb4fd6148e87538685eb31c60caec8e0d1f0eb"
+set "rev=bd3d07c08853622906074b8b4a88722d6a4250f8"
 if exist "%base%тестирование\restraunt-tests\run-visible.mjs" goto ready
 set "base=%LOCALAPPDATA%\RestaurantQA\%rev%\"
 if exist "%base%тестирование\restraunt-tests\run-visible.mjs" goto ready
